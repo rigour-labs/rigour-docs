@@ -1,0 +1,76 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/getting-started{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/QUICK_START.md",
+      "permanent": true
+    },
+    {
+      "source": "/cli/:page(ci-integration|exit-codes){/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/CI.md",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/fix-packet{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/FIX_PACKET.md",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/:page(hooks|ide-support){/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/AGENTS.md",
+      "permanent": true
+    },
+    {
+      "source": "/mcp/:page*{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/AGENTS.md",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/:page(ast-gates|ai-gates|owasp-coverage){/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/CHECKS.md",
+      "permanent": true
+    },
+    {
+      "source": "/gates/:page*{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/CHECKS.md",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/deep-analysis{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/MODEL_REVIEW.md",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/:page(presets|industry-presets){/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/CONFIGURATION.md",
+      "permanent": true
+    },
+    {
+      "source": "/reference/configuration{/}?",
+      "destination": "https://github.com/rigour-labs/rigour/blob/main/docs/CONFIG_REFERENCE.md",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "destination": "https://github.com/rigour-labs/rigour/tree/main/docs",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!robots\\.txt$).+)",
+      "destination": "https://github.com/rigour-labs/rigour/tree/main/docs",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

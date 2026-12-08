@@ -46,6 +46,9 @@ const config: Config = {
   url: 'https://docs.rigour.run',
   baseUrl: '/',
 
+  // Retired: every path redirects to the maintained docs in rigour-labs/rigour (see vercel.json).
+  noIndex: true,
+
   organizationName: 'rigour-labs',
   projectName: 'rigour',
 
@@ -66,6 +69,7 @@ const config: Config = {
           routeBasePath: '/',
         },
         blog: false,
+        sitemap: false,
         theme: {
           customCss: './src/css/custom.css',
         },
